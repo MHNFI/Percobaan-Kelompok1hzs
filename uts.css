@@ -1,0 +1,55 @@
+h1 {color: blueviolet;
+}
+p {text-align: justify;
+    margin: 20px auto;max-width:
+    1700px; padding: 0 20px;}
+
+table {
+    width: 80%;
+    border-collapse: collapse; 
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+}
+th, td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+}
+tr:nth-child(odd) {
+    background-color: #ff0000; 
+}
+tr:nth-child(even) {
+    background-color: #ffffff;
+}
+li:nth-child(even) {
+    background-color: rgb(0, 251, 255) ;
+}
+.galery {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    flex-wrap: wrap;}
+.galery img
+{
+    width: 220px;
+    border: 3px solid #ff0000;
+    border-radius: 12px;
+    box-shadow: 0 10px 10px rgb(47, 0, 255);}
+.video {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.video video {
+    width: 333px;
+    border-radius: 10px;
+    border: 3px solid #555;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    background: black;
+}
